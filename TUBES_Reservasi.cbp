@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="TUBES_Reservasi" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/TUBES_Reservasi" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/TUBES_Reservasi" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=c++17" />
+			<Add option="-fexceptions" />
+			<Add directory="include" />
+		</Compiler>
+		<Unit filename="include/bersama.h" />
+		<Unit filename="include/meja.h" />
+		<Unit filename="include/pelanggan.h" />
+		<Unit filename="include/reservasi.h" />
+		<Unit filename="include/tipe.h" />
+		<Unit filename="src/main.cpp" />
+		<Unit filename="src/bersama/input.cpp" />
+		<Unit filename="src/bersama/pilih.cpp" />
+		<Unit filename="src/bersama/relasi.cpp" />
+		<Unit filename="src/bersama/waktu.cpp" />
+		<Unit filename="src/meja/laporan_meja.cpp" />
+		<Unit filename="src/meja/meja.cpp" />
+		<Unit filename="src/meja/menu_laporan_meja.cpp" />
+		<Unit filename="src/meja/menu_meja.cpp" />
+		<Unit filename="src/meja/menu_relasi_meja.cpp" />
+		<Unit filename="src/meja/relasi_meja.cpp" />
+		<Unit filename="src/pelanggan/laporan_pelanggan.cpp" />
+		<Unit filename="src/pelanggan/menu_laporan_pelanggan.cpp" />
+		<Unit filename="src/pelanggan/menu_pelanggan.cpp" />
+		<Unit filename="src/pelanggan/menu_relasi_pelanggan.cpp" />
+		<Unit filename="src/pelanggan/pelanggan.cpp" />
+		<Unit filename="src/pelanggan/relasi_pelanggan.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
